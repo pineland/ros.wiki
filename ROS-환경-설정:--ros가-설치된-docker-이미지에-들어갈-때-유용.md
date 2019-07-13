@@ -1,13 +1,13 @@
 * 참고 사이트 : http://wiki.ros.org/ko/ROS/Tutorials/InstallingandConfiguringROSEnvironment
 
-# 1. ROS 기본 환경 설정하기 (ROS 명령어 PATH 추가 등)
+## 1. ROS 기본 환경 설정하기 (ROS 명령어 PATH 추가 등)
 만약 ROS가 설치되어 있다면, /opt/ros/<distro>/ 디렉토리가 존재하고 setup.*sh를 찾을 수 있다. 존재하지 않는다면, ROS를 설치해야 한다.  
 vi ~/.bashrc에 아래의 명령어를 추가한다.
 ######
     source /opt/ros/<distro>/setup.bash
 
-# 2. ROS 작업공간 만들고 등록하기
-아래의 명령어를 통해 catkin 작업공간을 만들어 본다.
+## 2. ROS 작업공간 만들고 등록하기
+아래의 명령어를 통해 catkin 작업공간을 만든다.
 ######
     $ mkdir -p ~/catkin_ws/src
     $ cd ~/catkin_ws/src
